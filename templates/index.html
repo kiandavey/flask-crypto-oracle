@@ -1,0 +1,7 @@
+<div class="card p-4 mt-4 d-inline-block">
+            <h2>Bitcoin Price</h2>
+            <p class="display-3 fw-bold text-success">${{ "{:,.2f}".format(bitcoin_price) }}</p>
+            <p class="text-secondary">Last Updated: {{ last_updated }}</p>
+            
+            <a href="/refresh" class="btn btn-primary btn-lg mt-2">Refresh Data</a>
+        </div>

@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1 class="mb-4">Price History</h1>
+    
+    <table class="table table-dark table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Timestamp</th>
+                <th>Price ($)</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in history_data %}
+            <tr>
+                <td>{{ row[0] }}</td>
+                <td>{{ row[1] }}</td>
+                <td class="text-success">${{ "{:,.2f}".format(row[2]) }}</td>
+            </tr>
+            {% endfor %}
+            </tbody>
+    </table>
+{% endblock %}

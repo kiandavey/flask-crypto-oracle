@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card p-4">
+            <h2 class="mb-3">System Settings</h2>
+            
+            <form action="/settings" method="POST">
+                <div class="mb-3">
+                    <label class="form-label">Application Name</label>
+                    <input type="text" name="user_app_name" class="form-control" placeholder="Enter new name...">
+                </div>
+                
+                <button type="submit" class="btn btn-warning w-100">Save Changes</button>
+            </form>
+            
+        </div>
+    </div>
+</div>
+{% endblock %}
